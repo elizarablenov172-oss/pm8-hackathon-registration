@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Hackathon</AssemblyName>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <!-- WFO1000: правило для визуального конструктора форм. Все элементы этой программы создаются в коде,
+         конструктор их свойства не сохраняет, поэтому правило не нужно. -->
+    <NoWarn>$(NoWarn);WFO1000</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Hackathon.Core\Hackathon.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Утилита снимков для отчёта открывает окна и вызывает их методы так же, как кнопки. -->
+    <InternalsVisibleTo Include="Hackathon.Screens" />
+  </ItemGroup>
+
+</Project>

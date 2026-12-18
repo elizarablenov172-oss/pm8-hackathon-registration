@@ -1,0 +1,7 @@
+# Результаты сборки .NET
+bin/
+obj/
+.vs/
+*.user
+# Рабочий файл заявок: Запуск.bat создаёт его из data/demo.json
+data/participants.json
