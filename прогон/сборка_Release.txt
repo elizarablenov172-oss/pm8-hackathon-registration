@@ -1,0 +1,12 @@
+  Определение проектов для восстановления...
+  Все проекты обновлены для восстановления.
+  Hackathon.Core -> D:\отчет пм 7 и пм 8\Отчеты Толганай\ПМ 8\проект\Хакатон\Hackathon.Core\bin\Release\net10.0\Hackathon.Core.dll
+  Hackathon.Tests -> D:\отчет пм 7 и пм 8\Отчеты Толганай\ПМ 8\проект\Хакатон\Hackathon.Tests\bin\Release\net10.0\Hackathon.Tests.dll
+  Hackathon.App -> D:\отчет пм 7 и пм 8\Отчеты Толганай\ПМ 8\проект\Хакатон\Hackathon.App\bin\Release\net10.0-windows\Hackathon.dll
+  Hackathon.Screens -> D:\отчет пм 7 и пм 8\Отчеты Толганай\ПМ 8\проект\Хакатон\tools\Hackathon.Screens\bin\Release\net10.0-windows\Hackathon.Screens.dll
+
+Сборка успешно завершена.
+    Предупреждений: 0
+    Ошибок: 0
+
+Прошло времени 00:00:02.08

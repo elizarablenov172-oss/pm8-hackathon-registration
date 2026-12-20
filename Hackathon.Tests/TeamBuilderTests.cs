@@ -78,7 +78,7 @@ public class TeamBuilderTests
             (Role.Backend, 3), (Role.Backend, 3), (Role.Frontend, 1), (Role.Frontend, 1));
         List<Team> teams = TeamBuilder.Build(people, 2);
         Assert.All(teams, t => Assert.Equal(4, t.TotalLevel));
-        Assert.All(teams, t => Assert.Empty(t.MissingRoles().Where(r => r is Role.Backend or Role.Frontend)));
+        Assert.All(teams, t => Assert.DoesNotContain(t.MissingRoles(), r => r is Role.Backend or Role.Frontend));
     }
 
     [Fact(DisplayName = "К-10 Результат не зависит от порядка заявок в списке")]
